@@ -1,0 +1,56 @@
+/* ===== Login page ===== */
+.login-card {
+    max-width: 440px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(16, 38, 31, .18);
+}
+
+.login-card .card-head {
+    background: linear-gradient(160deg, #0f6b52, #06291f);
+    border-bottom: 3px solid #f2c66d;
+}
+
+.login-card .card-head i {
+    font-size: 3.2rem;
+    color: #f2c66d;
+}
+
+.login-card .form-control,
+.login-card .input-group-text {
+    border-color: #cbdcd4;
+    padding: .65rem .85rem;
+}
+
+.login-card .input-group-text {
+    background: #f0f7f3;
+    color: #0f6b52;
+}
+
+.login-card .form-control:focus {
+    border-color: #0f6b52;
+    box-shadow: 0 0 0 .2rem rgba(15, 107, 82, .18);
+}
+
+.login-card .btn-theme {
+    background: linear-gradient(160deg, #0f6b52, #0a4d3b);
+    color: #fff;
+    font-weight: 600;
+    padding: .75rem;
+    border: 0;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px rgba(15, 107, 82, .3);
+    transition: transform .15s, box-shadow .15s;
+}
+
+.login-card .btn-theme i {
+    color: #f2c66d;
+}
+
+.login-card .btn-theme:hover,
+.login-card .btn-theme:focus-visible {
+    background: linear-gradient(160deg, #0a4d3b, #06291f);
+    color: #fff;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 22px rgba(15, 107, 82, .4);
+}

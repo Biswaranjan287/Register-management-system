@@ -1,0 +1,323 @@
+/* ===== Registration page ===== */
+:root {
+    --ink: #10261f;
+    --muted: #556b63;
+    --line: #cbdcd4;
+    --page: #eef5f1;
+    --primary: #0f6b52;
+    --primary-dark: #0a4d3b;
+}
+
+body {
+    background: var(--page);
+    color: var(--ink);
+    font-family: "Source Sans 3", system-ui, sans-serif;
+}
+
+.register-card {
+    max-width: 760px;
+    background: #fff;
+    border-top: 6px solid var(--primary);
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(16, 38, 31, .1);
+}
+
+.register-card h2 { font-weight: 700; }
+
+.subtitle { color: var(--muted); }
+
+.section-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--primary);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: .5rem;
+    margin: 2rem 0 1rem;
+}
+
+.form-label { font-weight: 600; }
+
+.form-control,
+.form-select {
+    border-color: var(--line);
+    border-radius: 8px;
+    padding: .65rem .85rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 .2rem rgba(15, 107, 82, .18);
+}
+
+textarea.form-control {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.btn-register {
+    background: var(--primary);
+    color: #fff;
+    font-weight: 600;
+    padding: .75rem;
+    border-radius: 8px;
+}
+
+.btn-register:hover,
+.btn-register:focus-visible {
+    background: var(--primary-dark);
+    color: #fff;
+}
+
+.btn-register:focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 2px;
+}
+
+/* Sidebar layout */
+body {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #eef5f1, #cfe5da);
+}
+
+.register-card {
+    border-top: 0;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(16, 38, 31, .16);
+}
+
+.register-card { max-width: 1040px; }
+
+.side-panel {
+    background: linear-gradient(160deg, #0f6b52, #06291f);
+    color: #fff;
+}
+
+.side-panel p { color: #cde8dc; }
+
+.hero-icon {
+    width: 130px;
+    height: 130px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .14);
+    box-shadow: 0 0 0 14px rgba(255, 255, 255, .07);
+    font-size: 3.8rem;
+}
+
+.mini-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, .12);
+    font-size: 1.35rem;
+}
+
+#personal { margin-top: 0; }
+
+.section-title i { margin-right: .4rem; }
+
+.input-group-text {
+    background: #f0f7f3;
+    border-color: var(--line);
+    color: var(--primary);
+}
+
+.toggle-pass:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: -2px;
+}
+
+/* Gold accents */
+.hero-icon,
+.mini-icon { color: #f2c66d; }
+
+.hero-icon { box-shadow: 0 0 0 2px #f2c66d, 0 0 0 16px rgba(242, 198, 109, .12); }
+
+.section-title { border-bottom: 2px solid #f2c66d; }
+
+/* ===== Country, State and District pages ===== */
+body {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #eef5f1, #cfe5da);
+    color: #10261f;
+    font-family: "Source Sans 3", system-ui, sans-serif;
+}
+
+.country-card {
+    max-width: 460px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(16, 38, 31, .18);
+}
+
+.card-head {
+    background: linear-gradient(160deg, #0f6b52, #06291f);
+    border-bottom: 3px solid #f2c66d;
+}
+
+.card-head i {
+    font-size: 3rem;
+    color: #f2c66d;
+}
+
+.form-control,
+.form-select,
+.input-group-text {
+    border-color: #cbdcd4;
+    padding: .65rem .85rem;
+}
+
+.input-group-text {
+    background: #f0f7f3;
+    color: #0f6b52;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #0f6b52;
+    box-shadow: 0 0 0 .2rem rgba(15, 107, 82, .18);
+}
+
+.btn-theme,
+.btn-theme:hover {
+    background: #0f6b52;
+    color: #fff;
+    font-weight: 600;
+    padding: .7rem;
+}
+
+.btn-theme:hover,
+.btn-theme:focus-visible {
+    background: #0a4d3b;
+    color: #fff;
+}
+
+/* ===== Users list page ===== */
+body {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #eef5f1, #cfe5da);
+    color: #10261f;
+    font-family: "Source Sans 3", system-ui, sans-serif;
+}
+
+.users-card {
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(16, 38, 31, .18);
+}
+
+.card-head {
+    background: linear-gradient(160deg, #0f6b52, #06291f);
+    border-bottom: 3px solid #f2c66d;
+}
+
+.card-head i {
+    font-size: 2.4rem;
+    color: #f2c66d;
+}
+
+.count-badge {
+    background: #f2c66d;
+    color: #06291f;
+    font-weight: 700;
+}
+
+.table thead th {
+    background: #f0f7f3;
+    color: #0f6b52;
+    border-bottom: 2px solid #f2c66d;
+    white-space: nowrap;
+}
+
+.table tbody tr:hover {
+    background: #f0f7f3;
+}
+
+.table td,
+.table th {
+    padding: .85rem 1rem;
+    vertical-align: middle;
+}
+
+.id-badge {
+    background: #e1f0e8;
+    color: #0a4d3b;
+    font-weight: 600;
+}
+
+/* ===== Users list: icons ===== */
+.table thead th i { margin-right: .25rem; }
+
+.avatar {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: linear-gradient(160deg, #0f6b52, #06291f);
+    color: #f2c66d;
+    font-weight: 700;
+    box-shadow: 0 0 0 2px #f2c66d;
+}
+
+.cell-icon { color: #0f6b52; margin-right: .25rem; }
+
+.place-pill {
+    display: inline-block;
+    white-space: nowrap;
+    padding: .25rem .65rem;
+    border-radius: 999px;
+    background: #e1f0e8;
+    color: #0a4d3b;
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.place-pill i { color: #0f6b52; }
+
+.count-badge i {
+    color: #06291f;
+    font-size: 1em;
+    margin-right: .25rem;
+}
+
+/* Top bar: user name and logout */
+.top-bar {
+    background: #fff;
+    padding: .75rem 1.25rem;
+    border-radius: 14px;
+    border-left: 5px solid #f2c66d;
+    box-shadow: 0 8px 24px rgba(16, 38, 31, .1);
+}
+
+.welcome-text { color: #556b63; }
+
+.user-name {
+    color: #10261f;
+    font-size: 1.1rem;
+}
+
+.btn-logout {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    padding: .5rem 1.1rem;
+    border-radius: 999px;
+    background: #0f6b52;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background .2s;
+}
+
+.btn-logout:hover,
+.btn-logout:focus-visible {
+    background: #0a4d3b;
+    color: #f2c66d;
+}
